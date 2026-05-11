@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+_transparent/
+output/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.bmp
+*.tiff
+!docs/**/*.png

@@ -1,0 +1,11 @@
+rembg[cpu]>=2.0.59
+pillow>=10.0.0
+onnxruntime>=1.17.0
+numpy>=1.24.0
+torch>=2.2.0
+torchvision>=0.17.0
+transformers>=4.40.0
+timm>=0.9.16
+einops>=0.7.0
+kornia>=0.7.2
+huggingface_hub>=0.23.0
